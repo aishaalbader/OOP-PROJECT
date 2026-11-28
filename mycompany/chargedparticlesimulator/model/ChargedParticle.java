@@ -1,4 +1,3 @@
-// لمار
 package com.mycompany.chargedparticlesimulator.model;
 
 // Derived class that inherites from Particle
