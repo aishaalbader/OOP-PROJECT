@@ -1,4 +1,4 @@
-// لمار
+
 package com.mycompany.chargedparticlesimulator.model;
 
 // Represents a uniform electric field
