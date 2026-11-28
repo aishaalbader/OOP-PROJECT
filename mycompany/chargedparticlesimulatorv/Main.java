@@ -1,4 +1,4 @@
-// رغد
+
 package com.mycompany.chargedparticlesimulatorv;
 
 import com.mycompany.chargedparticlesimulator.gui.SimulationView;
