@@ -1,4 +1,3 @@
-// حصه
 package com.mycompany.chargedparticlesimulator.utilities;
 // Custom exception for invalid simulation inputs
 public class InvalidSimulationInputException extends Exception {
