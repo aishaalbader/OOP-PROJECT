@@ -1,4 +1,3 @@
-// سفانة
 package com.mycompany.chargedparticlesimulator.gui;
 // Project Layer Imports (MVC Architecture Components)
 import com.mycompany.chargedparticlesimulator.data.CsvFileManager;
